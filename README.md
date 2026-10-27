@@ -11,7 +11,7 @@
 
 - 🚀 Ambitious to be a full-stack developer.
 - ☁️ Intersted in Cloud Computing/Software/♾️.
-- 💻 Working on backdoor attacks.
+- 💻 Working on Computing-Power and Electricity Synergy.
 
 <!--
 ### My Skill Stack
