@@ -1,70 +1,33 @@
-### Hey there 👋
+[![Yuanhao Shen · @AryCra07 — 大地无边，草木各得其雨。](./rain.svg)](https://arycra07.github.io/)
 
-## Who am I?
+I’m a master’s student in computer science at **BUPT** in Beijing. I study **GPU scheduling across data centers**.
 
-- 🏫 Senior from Beijing University of Posts and Telecommunications.
-- 💻 Major in Computer Science and Technology.
-- ❤️ Deep love for programming and open source, for a better world.
-- 💡 &nbsp;INTJ-A.
+When the grid asks a data center to draw less power for the next 15 minutes, which jobs can wait, which can run elsewhere, and which need to start now to finish on time?
 
-## About my coding life
+I build backend services in **Go** and explore how **coding agents** choose tools and remember past work. My earlier research focused on backdoors in image classifiers.
 
-- 🚀 Ambitious to be a full-stack developer.
-- ☁️ Intersted in Cloud Computing/Software/♾️.
-- 💻 Working on computing-power coordination and scheduling.
+### Selected projects
 
-<!--
-### My Skill Stack
-<table>
- <tr>
-  <td valign="top" width="33%">
-   <h4>Frontend</h4>
-   <div align="center">  
-    <a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-    <a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-    <a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
-    <a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-    <a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-    <a href="https://vuejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/vuejs-original-wordmark.svg" alt="Vue.js" height="50" /></a>  
-    <a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-   </div>
-  </td>
-  
-  <td valign="top" width="33%">
-   <h4>Backend</h4>
-   <div align="center">  
-    <a href="https://www.cprogramming.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/c-original.svg" alt="C" height="50" /></a>  
-    <a href="https://www.java.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java" height="50" /></a>  
-    <a href="https://go.dev/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/go-original.svg" alt="Go" height="50" /></a>  
-    <a href="https://docs.spring.io/spring-framework/docs/3.0.x/reference/expressions.html#:~:text=The%20Spring%20Expression%20Language%20(SpEL,and%20basic%20string%20templating%20functionality." target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/springio-icon.svg" alt="Spring" height="50" /></a>  
-    <a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-   </div>
-  </td>
+- [**Inference benchmarks**](https://github.com/AryCra07/general-inference-benchmark) · GPU power and latency measurements for Whisper, GNNs, and [vision models](https://github.com/AryCra07/vision-inference-benchmark).
+- [**Grid traces**](https://github.com/AryCra07/grid-trace-data-foundation) · A pipeline that turns Alibaba cluster traces into multi-site scheduling scenarios.
+- [**chatbot-DSL**](https://github.com/AryCra07/chatbot-DSL) · A scripting language for customer service bots built with Go, Python, and gRPC.
+- [**NoDNS**](https://github.com/AryCra07/NoDNS) · An asynchronous DNS server in C with libuv and an LRU cache.
 
-  <td valign="top" width="33%">
-   <h4>DevOps</h4>
-   <div align="center">
-    <a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-    <a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
-    <a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-    <a href="https://aws.amazon.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="50" /></a>  
-    <a href="https://kubernetes.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kubernetes-icon.svg" alt="Kubernetes" height="50" /></a>  
-    <a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-   </div>
-  </td>
- </tr>
-</table>  
--->
+### After hours
 
-<!-- ### My stats
+I follow football and table tennis. I read Haizi and Lorca, and sometimes write poems of my own.
 
-|<img width=500px align="center" src="https://github-readme-stats.vercel.app/api?username=AryCra07&show_icons=true&include_all_commits=true&count_private=true&theme=buefy&hide_border=true" alt="AryCra07's github stats" /> |<img width=500px align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AryCra07&hide=jupyter%20notebook,css,html&layout=compact&theme=buefy&hide_border=true" />|
-| ------------- | ------------- | -->
+[Poetry&nbsp;·&nbsp;雨水明亮](https://arycra07.github.io/categories/%E9%9B%A8%E6%B0%B4%E6%98%8E%E4%BA%AE/)　 [Philosophy&nbsp;·&nbsp;泉中影](https://arycra07.github.io/categories/%E6%B3%89%E4%B8%AD%E5%BD%B1/)　 [Research&nbsp;notes&nbsp;·&nbsp;论文阅读](https://arycra07.github.io/categories/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/)
 
+### GitHub activity
 
-
-<!-- <p align="center">
-<img src="https://badges.pufler.dev/repos/AryCra07?style=flat-square&color=red&logo=github">
-<img src="https://badges.pufler.dev/commits/monthly/AryCra07?style=flat-square&color=blue&logo=github">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AryCra07&amp;theme=tokyonight">
+    <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AryCra07&amp;theme=github" alt="AryCra07’s GitHub stats including commits, stars, pull requests and issues">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AryCra07&amp;theme=tokyonight">
+    <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AryCra07&amp;theme=github" alt="Top programming languages by commit count">
+  </picture>
 </p>
--->
