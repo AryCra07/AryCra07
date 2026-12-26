@@ -11,7 +11,7 @@
 
 - 🚀 Ambitious to be a full-stack developer.
 - ☁️ Intersted in Cloud Computing/Software/♾️.
-- 💻 Working on Computing-Power and Electricity Synergy.
+- 💻 Working on computing-power coordination and scheduling.
 
 <!--
 ### My Skill Stack
@@ -56,10 +56,10 @@
 </table>  
 -->
 
-### My stats
+<!-- ### My stats
 
 |<img width=500px align="center" src="https://github-readme-stats.vercel.app/api?username=AryCra07&show_icons=true&include_all_commits=true&count_private=true&theme=buefy&hide_border=true" alt="AryCra07's github stats" /> |<img width=500px align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AryCra07&hide=jupyter%20notebook,css,html&layout=compact&theme=buefy&hide_border=true" />|
-| ------------- | ------------- |
+| ------------- | ------------- | -->
 
 
 
