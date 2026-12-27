@@ -6,12 +6,10 @@ When the grid asks a data center to draw less power for the next 15 minutes, whi
 
 I build backend services in **Go** and explore how **coding agents** choose tools and remember past work. My earlier research focused on backdoors in image classifiers.
 
-### Selected projects
+### Current research
 
-- [**Inference benchmarks**](https://github.com/AryCra07/general-inference-benchmark) · GPU power and latency measurements for Whisper, GNNs, and [vision models](https://github.com/AryCra07/vision-inference-benchmark).
-- [**Grid traces**](https://github.com/AryCra07/grid-trace-data-foundation) · A pipeline that turns Alibaba cluster traces into multi-site scheduling scenarios.
-- [**chatbot-DSL**](https://github.com/AryCra07/chatbot-DSL) · A scripting language for customer service bots built with Go, Python, and gRPC.
-- [**NoDNS**](https://github.com/AryCra07/NoDNS) · An asynchronous DNS server in C with libuv and an LRU cache.
+- **Tiphys** learns where and when to run GPU jobs as power targets shift and deadlines don’t.
+- **SPAR** brings interrupted jobs back online, moving others only when recovery or power targets demand it.
 
 ### After hours
 
