@@ -4,7 +4,7 @@ I’m a master’s student in computer science at **BUPT** in Beijing. I study *
 
 When the grid asks a data center to draw less power for the next 15 minutes, which jobs can wait, which can run elsewhere, and which need to start now to finish on time?
 
-I write most of my code in **Python**. My earlier research focused on backdoors in image classifiers.
+My earlier research focused on backdoors in image classifiers.
 
 ### Current research
 
